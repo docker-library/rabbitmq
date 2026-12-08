@@ -3,26 +3,17 @@
 set -Eeuo pipefail
 
 declare -A alpineVersions=(
-	[4.0]='3.25'
-	[4.1]='3.25'
-	[4.2]='3.25'
 	[4.3]='3.25'
 	[4.4]='3.25'
 )
 
 declare -A ubuntuVersions=(
-	[4.0]='24.04'
-	[4.1]='24.04'
-	[4.2]='24.04'
 	[4.3]='24.04'
 	[4.4]='26.04'
 )
 
 # https://www.rabbitmq.com/which-erlang.html ("Maximum supported Erlang/OTP")
 declare -A otpMajors=(
-	[4.0]='27'
-	[4.1]='27'
-	[4.2]='27'
 	[4.3]='27'
 	[4.4]='29'
 )
@@ -30,9 +21,6 @@ declare -A otpMajors=(
 # https://www.openssl.org/policies/releasestrat.html
 # https://www.openssl.org/source/
 declare -A opensslMajors=(
-	[4.0]='3.5'
-	[4.1]='3.5'
-	[4.2]='3.5'
 	[4.3]='3.5'
 	[4.4]='3.5'
 )
