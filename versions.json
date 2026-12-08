@@ -1,7 +1,7 @@
 {
   "4.0": {
     "alpine": {
-      "version": "3.23"
+      "version": "3.25"
     },
     "openssl": {
       "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03",
@@ -40,7 +40,7 @@
   "4.0-rc": null,
   "4.1": {
     "alpine": {
-      "version": "3.23"
+      "version": "3.25"
     },
     "openssl": {
       "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03",
@@ -79,7 +79,7 @@
   "4.1-rc": null,
   "4.2": {
     "alpine": {
-      "version": "3.23"
+      "version": "3.25"
     },
     "openssl": {
       "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03",
@@ -118,7 +118,7 @@
   "4.2-rc": null,
   "4.3": {
     "alpine": {
-      "version": "3.23"
+      "version": "3.25"
     },
     "openssl": {
       "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03",
@@ -157,7 +157,7 @@
   "4.3-rc": null,
   "4.4": {
     "alpine": {
-      "version": "3.24"
+      "version": "3.25"
     },
     "openssl": {
       "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03",
