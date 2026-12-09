@@ -37,10 +37,10 @@ ENV OPENSSL_SOURCE_SHA256="809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf
 # https://www.openssl.org/source/
 ENV OPENSSL_PGP_KEY_IDS="0xB146647E45A7B33947AB226B2A2C87D161692D40"
 
-ENV OTP_VERSION=29.1.3
+ENV OTP_VERSION=29.2
 # TODO add PGP checking when the feature will be added to Erlang/OTP's build system
 # https://erlang.org/pipermail/erlang-questions/2019-January/097067.html
-ENV OTP_SOURCE_SHA256="44d8ee7f0964537ddb328fe2f6307d3338c3fdd1b2826938d490907771ba70d2"
+ENV OTP_SOURCE_SHA256="b5d2a40c3503c0f2e930e69eb349b50cdf6a52dbcbc56c7efc8c0942dd27d0b1"
 
 # install openssl & erlang to a path that isn't auto-checked for libs to prevent accidental use by system packages
 ENV ERLANG_INSTALL_PATH_PREFIX=/opt/erlang
